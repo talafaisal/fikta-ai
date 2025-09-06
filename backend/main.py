@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from backend.api.routes.generate import router as generate_router
 from backend.config.settings import settings
 from backend.api.routes.health import router as health_router
 
@@ -18,6 +19,7 @@ app.add_middleware(
 )
 
 app.include_router(health_router, prefix="/health", tags=["health"])
+app.include_router(generate_router, prefix="/api", tags=["generate"])
 
 @app.get("/")
 async def root():

@@ -2,7 +2,11 @@
 
 AI-powered platform for generating realistic mock data in various formats.
 
-## Phase 1 Setup Complete ✅
+## Version 1 🚀
+
+This is the **first release** of Fikta.AI.  
+Currently, the only supported feature is **tabular data generation (CSV)** via the backend API.  
+Future versions will expand to documents, Excel, frontend UI, and more.
 
 ### Quick Start
 
@@ -22,10 +26,6 @@ AI-powered platform for generating realistic mock data in various formats.
    python backend/main.py
    ```
 
-4. **Run Frontend** (in another terminal)
-   ```bash
-   streamlit run frontend/app.py
-   ```
 
 5. **Access the Application**
    - Backend API: http://localhost:8000
@@ -39,17 +39,14 @@ fikta-ai/
 ├── backend/           # FastAPI backend
 ├── frontend/          # Streamlit frontend  
 ├── tests/             # Test files
-├── docs/              # Documentation
-├── temp/              # Temporary file storage
 └── requirements.txt   # Dependencies
 ```
 
-### Next Steps (Phase 2)
-
-- Implement core data generation tools
-- Add CSV/Excel generators
-- Add document generators
-- Add file bundling functionality
+### Next Steps
+- Document generation (coming soon)
+- Excel/Word/PDF support (coming soon)
+- Streamlit frontend (coming soon)
+- Automated tests (coming soon)
 
 ### Health Check
 

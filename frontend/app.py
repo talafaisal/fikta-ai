@@ -22,14 +22,6 @@ if page == "Home":
     This platform helps you generate realistic mock data for:
     - **CSV/Excel**: Structured tabular data
     - **Documents**: DOCX files with realistic content  
-    - **Text Files**: Various text formats for testing
-    - **Smart Assistant**: AI-powered data generation
-    
-    ### Getting Started
-    1. Set up your OpenAI API key in the `.env` file
-    2. Choose a generation type from the sidebar
-    3. Provide prompts and specifications
-    4. Download your generated files!
     """)
     
     # Health check
